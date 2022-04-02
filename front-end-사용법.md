@@ -1,6 +1,6 @@
 # front-end
 
-## How to run
+## How to use
 ```
 npm install
 ```
