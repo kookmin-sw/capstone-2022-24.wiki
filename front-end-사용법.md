@@ -1,6 +1,6 @@
 # front-end
 
-## Project setup
+## How to run
 ```
 npm install
 ```
