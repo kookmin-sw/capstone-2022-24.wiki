@@ -1,6 +1,11 @@
 # front-end
 
 ## How to use
+~~~
+cd ./src/front-end
+~~~
+### Install Node Package Manager
+
 ```
 npm install
 ```
