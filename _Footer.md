@@ -1,1 +1,1 @@
-[CAPSTONE-2022-24] 온갖(Ongot) Wiki
+[CAPSTONE-2022-24] 온갖(OnGot) Wiki
