@@ -1,5 +1,2 @@
 
-![service_icon_수정](https://user-images.githubusercontent.com/39540609/161305349-689e6bb7-34b0-42a0-b62d-1f921c19d8d7.png)
-
-## 온갖(OnGot)
-OTT 모아보기 웹서비스
+![ongot_banner](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d59421a5-744c-48c7-a0b4-eee85064700e/ongot_banner.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220405%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220405T180736Z&X-Amz-Expires=86400&X-Amz-Signature=c2cae0788a8ec2a40062f5d5a3d1d4e7bb146bee7e84db31901dbf4dd0864a3d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22ongot_banner.png%22&x-id=GetObject)
