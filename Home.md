@@ -1,2 +1,1 @@
-
-![ongot_banner](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d59421a5-744c-48c7-a0b4-eee85064700e/ongot_banner.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220405%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220405T180736Z&X-Amz-Expires=86400&X-Amz-Signature=c2cae0788a8ec2a40062f5d5a3d1d4e7bb146bee7e84db31901dbf4dd0864a3d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22ongot_banner.png%22&x-id=GetObject)
+![image](https://user-images.githubusercontent.com/39542793/162587552-75ea7730-b319-4d62-af60-bd24a3745341.png)
