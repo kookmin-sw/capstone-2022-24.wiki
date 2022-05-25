@@ -14,7 +14,7 @@
     전시 자료
   </summary>
   <ul>
-    <li><a href=""></a></li>
+    <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/%EC%A0%84%EC%8B%9C-%ED%8F%AC%EC%8A%A4%ED%84%B0">전시 포스터</a></li>
     <li><a href=""></a></li>
     <li><a href=""></a></li>
   </ul>
