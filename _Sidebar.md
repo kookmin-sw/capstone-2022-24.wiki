@@ -6,7 +6,7 @@
 </ul>
 <h2>Documents</h2>
 <ul>
-  <li><a href="">API Examples</a></li>
+  <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/API-Examples">API Examples</a></li>
 </ul>
 <h2>기타 문서</h2>
 <details>
