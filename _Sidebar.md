@@ -6,7 +6,7 @@
 </ul>
 <h2>Documents</h2>
 <ul>
-  <li><a href=""></a></li>
+  <li><a href="">API Examples</a></li>
 </ul>
 <h2>기타 문서</h2>
 <details>
