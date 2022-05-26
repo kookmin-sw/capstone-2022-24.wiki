@@ -23,5 +23,5 @@
 <ul>
   <li><a href="https://capstone-2022.notion.site/b79a4b3184bf44e786561bc82bf87ce0">🧭 사이트맵</a></li>
   <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/%EC%A0%84%EC%8B%9C-%ED%8F%AC%EC%8A%A4%ED%84%B0">🏙 전시 포스터</a></li>
-  <li><a href=""></a></li>
+  <li><a href="">ERD</a></li>
 </ul>
