@@ -18,7 +18,7 @@
 <h2>Documents</h2>
 <ul>
   <li><a href="https://capstone-2022.notion.site/b79a4b3184bf44e786561bc82bf87ce0">🧭 사이트맵</a></li>
-  <li><a href="">💡 ERD</a></li>
+  <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/ERD">💡 ERD</a></li>
   <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/API-Examples">📝 API Examples</a></li>
 </ul
 <h2>Others</h2>
