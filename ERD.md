@@ -1,1 +1,2 @@
-![ongot-erd](https://user-images.githubusercontent.com/39540609/170473344-e17ac0be-52db-4ab6-9062-a5f610266613.png)
+![ERD](https://user-images.githubusercontent.com/39540609/170479140-09f52cf2-9ee7-4770-b326-8967da0b4670.png)
+
