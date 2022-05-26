@@ -16,9 +16,6 @@
 </ul>
 <h2>Documents</h2>
 <ul>
-  <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">중간발표 자료</a></li>
-  <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">최종발표 자료</a></li>
-  <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/%EC%88%98%ED%96%89%EA%B2%B0%EA%B3%BC%EB%B3%B4%EA%B3%A0%EC%84%9C">수행결과보고서</a></li> 
   <li><a href="https://github.com/kookmin-sw/capstone-2022-24/wiki/API-Examples">API Examples</a></li>
 </ul>
 <h2>기타 문서</h2>
